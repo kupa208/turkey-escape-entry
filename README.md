@@ -1,6 +1,7 @@
 # turkey-escape-entry — Pardon Run
 
 [![make.fun · turkey-run-game-01](https://make.fun/badge/turkey-run-game-01.svg)](https://make.fun/bounty/turkey-run-game-01?utm_source=github&utm_medium=readme&utm_campaign=turkey-run-game-01)
+[![make.fun rank](https://make.fun/badge/turkey-run-game-01/rank.svg)](https://make.fun/bounty/turkey-run-game-01)
 [![make.fun rank](https://make.fun/badge/turkey-run-game-01/kupa208/turkey-escape-entry/rank.svg)](https://make.fun/bounty/turkey-run-game-01)
 [![make.fun reward](https://make.fun/badge/turkey-run-game-01/kupa208/turkey-escape-entry/reward.svg)](https://make.fun/bounty/turkey-run-game-01)
 
